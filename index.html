@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ростов Сегодня — Новости города</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-top">
+        <div class="logo-block">
+          <div class="logo-mark">RND</div>
+          <div class="logo-text">
+            <div class="logo-title">Ростов Сегодня</div>
+            <div class="logo-subtitle">городской новостной портал</div>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="header-city">Ростов-на-Дону</span>
+          <span class="header-date" id="header-date"></span>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="#top-news">Главное</a>
+        <a href="#city-life">Город</a>
+        <a href="#incidents">Происшествия</a>
+        <a href="#search">Розыск</a>
+        <a href="#photo">Фоторепортажи</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="content">
+        <section id="top-news" class="block block-main">
+          <h2 class="block-title">Главная новость дня</h2>
+          <article class="featured-article">
+            <div class="featured-tag">Эксклюзив</div>
+            <h1>
+              Ночная набережная: как изменилась главная прогулочная зона Ростова
+            </h1>
+            <p class="featured-meta">
+              <span>Город</span> · <span>Сегодня</span> ·
+              <span>Автор: Редакция</span>
+            </p>
+            <p>
+              Обновлённая набережная Дона стала одной из самых обсуждаемых тем
+              в городе. Новая подсветка, зоны отдыха и велодорожки меняют
+              привычный городской маршрут ростовчан.
+            </p>
+            <p>
+              Мы прошлись по всей набережной от Ворошиловского до Сиверса и
+              собрали мнения горожан о том, что получилось удачно, а что ещё
+              требует доработки.
+            </p>
+            <a href="#" class="read-more">Читать полностью</a>
+          </article>
+        </section>
+
+        <section id="city-life" class="block">
+          <h2 class="block-title">Жизнь города</h2>
+          <div class="cards-grid">
+            <article class="news-card">
+              <span class="badge badge-city">Город</span>
+              <h3>Новый маршрут общественного транспорта свяжет север и юг</h3>
+              <p>
+                С понедельника запускается экспериментальный автобусный маршрут,
+                который разгрузит центр и сократит время в пути для жителей
+                удалённых районов.
+              </p>
+              <span class="card-meta">Транспорт · 12:30</span>
+            </article>
+            <article class="news-card">
+              <span class="badge badge-city">Культура</span>
+              <h3>Фестиваль уличной музыки пройдёт на Театральной площади</h3>
+              <p>
+                Ростовских музыкантов приглашают подать заявки на участие в
+                летнем фестивале уличной музыки под открытым небом.
+              </p>
+              <span class="card-meta">Афиша · 09:10</span>
+            </article>
+            <article class="news-card">
+              <span class="badge badge-city">Погода</span>
+              <h3>Выходные обещают быть жаркими: что советуют синоптики</h3>
+              <p>
+                Температура поднимется выше +30 °C, при этом ожидается сильный
+                ветер. Врачи напоминают о важности питьевого режима.
+              </p>
+              <span class="card-meta">Погода · Вчера</span>
+            </article>
+          </div>
+        </section>
+
+        <section id="incidents" class="block">
+          <h2 class="block-title">Происшествия</h2>
+          <article class="news-row">
+            <div class="incident-body">
+              <div class="incident-text">
+                <h3>
+                  В Ростове полиция разыскивает мужчину, попавшего на камеры видеонаблюдения в супермаркете "Перекресток"
+                </h3>
+                <p>
+                  Ростов-на-Дону. В торговом центре «Киноцентр Большой» в магазине «Перекрёсток» сотрудники службы безопасности зафиксировали на камерах видеонаблюдения молодого человека, который, по предварительной информации, был причастен к нескольким инцидентам, связанным с кражей товара.
+
+По данным представителей торговой точки, мужчина на вид 20–22 лет неоднократно появлялся в магазине. Из-за низкого качества записи камер наблюдения лицо подозреваемого было размытым.
+
+Сотрудники правоохранительных органов начали проверку. Для установления личности была проведена цифровая обработка изображения с применением технологий искусственного интеллекта, в результате чего был составлен фоторобот предполагаемого посетителя.
+
+Полиция обращается к гражданам, которые могли находиться в магазине в указанные дни и располагают какой-либо информацией, способной помочь установить личность мужчины, с просьбой обратиться в правоохранительные органы.
+
+Проверка продолжается.
+                </p>
+              </div>
+              <div class="incident-photo">
+                
+                <img src="vorishka.jpg" alt="Кадр с камеры наблюдения" />
+              </div>
+            </div>
+            <span class="row-meta">Происшествия · Сегодня, 08:20</span>
+          </article>
+          <article class="news-row">
+            <div>
+              <h3>На проспекте Нагибина временно ограничат движение</h3>
+              <p>
+                В связи с дорожными работами по ночам будет ограничено движение
+                на участке проспекта Нагибина. Водителей просят планировать
+                маршрут заранее.
+              </p>
+            </div>
+            <span class="row-meta">Трафик · Сегодня, 07:15</span>
+          </article>
+        </section>
+
+        <section id="search" class="block block-accent">
+          <h2 class="block-title">Розыск и ориентировки</h2>
+          <div class="search-banner">
+            <div class="search-photo">
+              <div class="photo-placeholder">
+                Фоторобот
+                <span>иллюстрация</span>
+              </div>
+            </div>
+            <div class="search-info">
+              <h3>Полиция разыскивает свидетелей инцидента на набережной</h3>
+              <p>
+                2 марта, около 22:30, на набережной Дона в районе Ворошиловского
+                моста произошёл конфликт между несколькими молодыми людьми.
+                Полиция просит откликнуться очевидцев произошедшего.
+              </p>
+              <ul class="search-details">
+                <li>Анонимность обращений гарантируется.</li>
+                <li>
+                  Информация принимается по телефону горячей линии
+                  8&nbsp;(800)&nbsp;000‑00‑00.
+                </li>
+                <li>
+                  Также можно обратиться в ближайший отдел полиции или через
+                  официальный сайт МВД.
+                </li>
+              </ul>
+              <a href="#" class="read-more">Сообщить информацию</a>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="sidebar">
+        <section class="sidebar-block">
+          <h3>Коротко о главном</h3>
+          <ul class="short-list">
+            <li>Открылся новый парк в Западном жилом массиве.</li>
+            <li>На выходных перекроют часть Береговой для фестиваля.</li>
+            <li>В центре города обновляют маршруты трамваев.</li>
+            <li>ФК «Ростов» готовится к домашнему матчу.</li>
+          </ul>
+        </section>
+        <section id="photo" class="sidebar-block">
+          <h3>Фотодень Ростова</h3>
+          <div class="photo-card">
+            <div class="photo-thumb"></div>
+            <p>Закат над Доном: виды с левого берега.</p>
+          </div>
+        </section>
+        <section class="sidebar-block">
+          <h3>Подписка на новости</h3>
+          <form class="subscribe-form">
+            <label>
+              E-mail
+              <input type="email" placeholder="you@example.com" required />
+            </label>
+            <button type="submit">Подписаться</button>
+          </form>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div>© <span id="footer-year"></span> «Ростов Сегодня»</div>
+      <div class="footer-links">
+        <a href="#">Редакция</a>
+        <a href="#">Реклама</a>
+        <a href="#">Обратная связь</a>
+      </div>
+    </footer>
+
+    <script>
+      const dateEl = document.getElementById("header-date");
+      const yearEl = document.getElementById("footer-year");
+      const now = new Date();
+      const months = [
+        "января",
+        "февраля",
+        "марта",
+        "апреля",
+        "мая",
+        "июня",
+        "июля",
+        "августа",
+        "сентября",
+        "октября",
+        "ноября",
+        "декабря",
+      ];
+      dateEl.textContent =
+        now.getDate() + " " + months[now.getMonth()] + " " + now.getFullYear();
+      yearEl.textContent = now.getFullYear();
+    </script>
+  </body>
+</html>
